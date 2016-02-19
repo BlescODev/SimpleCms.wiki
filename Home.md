@@ -5,6 +5,6 @@ Here you will find our guides
 * [the content management guide](#)
 * [the settings guide](#)
 
-but also our documentations
+and also our documentations
 * [the API documentation](#)
 * [the CSS documentation](#)
