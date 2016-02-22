@@ -27,7 +27,7 @@ Done. You successfully installed and setup SimpleCms. The server should be up an
 If you get the Permission denied error check your command and ensure you didn't forget the 'sudo' at the beginning. 'sudo' elevates the following command to be executed with root privileges. 
 If you didn't forget it your user is not allowed to take this action. You need to change to a user with the required rights. Use this command to __switch to this user__:
 
-'su <username>'
+'su \<username\>'
 
 Enter the password the account and retry the command which failed.
 If it still doesn't work contact your system administrator or if its your personal laptop reach out for support from the manufacturer.
