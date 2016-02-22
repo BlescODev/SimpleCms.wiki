@@ -11,9 +11,9 @@ This article contains the specification of the page data transfer object.
 * layer :int
 * title :string
 * text :string
-* media :media
+* media :**media**
 * links :strings
-* children :contents
+* children :**contents**
 
 ###media
 * type :string [img / video / audio / ...]
