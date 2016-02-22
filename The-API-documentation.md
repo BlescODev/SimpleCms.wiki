@@ -3,7 +3,7 @@
 ## Page
 ###`GET: /pages/<route>`
 Returns the page specified via the `route` parameter.
-###`GET: /pages<route>/`
+###`GET: /pages/<route>/`
 Returns the paths of each page in the specified source directory.
 ###`POST: /pages/<route>`
 Expects a page in the Request-Body.
