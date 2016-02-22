@@ -33,7 +33,7 @@ Deletes the media at the specified location.
 ###`DELETE: /css/<route>`
 
 ## HTML
-###`GET: /pages/<route>`
+###`GET: /html/<route>`
 
 ## JS
 ###`GET: /js/<route>`
