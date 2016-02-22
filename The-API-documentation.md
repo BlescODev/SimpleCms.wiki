@@ -1,11 +1,11 @@
 # The API documentation
 
 ## Page
-###`GET: /pages/<route>`
+###`GET: /page/<route>`
 Returns the page specified via the `route` parameter.
-###`GET: /pages/<route>/`
+###`GET: /pages/<route>`
 Returns the paths of each page in the specified source directory.
-###`POST: /pages/<route>`
+###`POST: /page/<route>`
 Expects a page in the Request-Body.
 
 Adds the specified page at the specified location.
@@ -15,7 +15,7 @@ Deletes the media at the specified location.
 ## Media
 ###`GET: /media/<route>`
 Returns the media specified via the `route` parameter.
-###`GET: /media/<route>/`
+###`GET: /medialist/<route>`
 Returns the paths of each file in the specified source folder.
 ###`POST: /media/<route>`
 Expects a file in the Request-Body.
