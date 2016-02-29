@@ -1,5 +1,5 @@
 #The page DTO
-This article contains the specification of the page data transfer object.
+This article contains the specification of the `page data transfer object`.
 
 ###page
 * title :string
@@ -8,6 +8,7 @@ This article contains the specification of the page data transfer object.
 * footer :**contents**
 
 ###content
+* position :int
 * layer :int
 * title :string
 * text :string
