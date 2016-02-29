@@ -1,4 +1,4 @@
-#The page DTO
+#The page DTO specification
 This article contains the specification of the `page data transfer object`.
 
 ###page
