@@ -1,13 +1,13 @@
 # The API documentation
 ## Client
-[The client endpoint specification](#)
+[The client endpoint specification](https://github.com/BlescODev/SimpleCms/wiki/The-client-endpoint-specification)
 ## Page
-[The pages endpoint specification](#)
+[The pages endpoint specification](https://github.com/BlescODev/SimpleCms/wiki/The-pages-endpoint-specification)
 ## Media
-[The media endpoint specification](#)
+[The media endpoint specification](https://github.com/BlescODev/SimpleCms/wiki/The-media-endpoint-specification)
 ## CSS
-[The CSS endpoint specification](#)
+[The CSS endpoint specification](https://github.com/BlescODev/SimpleCms/wiki/The-CSS-endpoint-specification)
 ## HTML
-[The HTML endpoint specification](#)
+[The HTML endpoint specification](https://github.com/BlescODev/SimpleCms/wiki/The-HTML-endpoint-specification)
 ## JS
-[The JS endpoint specification](#)
+[The JS endpoint specification](https://github.com/BlescODev/SimpleCms/wiki/The-JS-endpoint-specification)
