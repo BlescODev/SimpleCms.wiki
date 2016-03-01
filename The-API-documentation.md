@@ -5,10 +5,14 @@
 Returns the page specified via the `route` parameter.
 ###`GET: /pages/<route>`
 Returns the paths of each page in the specified source directory.
-###`POST: /pages/<route>.scms`
-Expects a page in the Request-Body.
+###`PUT: /pages/<route>`
+Creates a new page.
 
-Adds the specified page at the specified location.
+Expects a route - as `route` - and a page - as `page` - in the request-body.
+###`POST: /pages/<route>.scms`
+Updates the specified page at the specified location.
+
+Expects a page - as `page` - in the request-body.
 ###`DELETE: /pages/<route>.scms`
 Deletes the media at the specified location.
 
@@ -19,9 +23,10 @@ Returns the media specified as `route` parameter.
 ###`GET: /media/<route>`
 Returns the paths of each file in the specified source folder.
 ###`POST: /media/<route>.*`
-Expects a file in the Request-Body.
+Updates the specified media.
 
-Adds the specified media at the specified location.
+Expects a file - as `file` - in the request-body.
+
 ###`DELETE: /media/<route>.*`
 Deletes the media at the specified location.
 
