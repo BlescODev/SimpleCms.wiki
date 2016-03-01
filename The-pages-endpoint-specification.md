@@ -1,4 +1,4 @@
-# The page endpoint specification
+# The pages endpoint specification
 The page endpoint handles requests on `/page/`.
 ##`GET: /pages/<route>`
 Returns the paths of each page in the specified source directory.
