@@ -25,5 +25,5 @@ This article contains the specification of the `page data transfer object`.
 ###settings:video
 * showControls :bool
 
-:settings:audio
-    -showControls :bool
+###settings:audio
+* showControls :bool
