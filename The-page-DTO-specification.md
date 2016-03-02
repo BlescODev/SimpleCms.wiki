@@ -2,6 +2,7 @@
 This article contains the specification of the `page data transfer object`.
 
 ###page
+* id :uuid
 * title :string
 * navigation :**contents**
 * content :**contents**
