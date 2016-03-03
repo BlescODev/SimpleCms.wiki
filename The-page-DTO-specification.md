@@ -14,13 +14,17 @@ This article contains the specification of the `page data transfer object`.
 * title :string
 * text :string
 * media :**media**
-* links :strings
-* children :**contents**
+* links :**link**
+* children :**content**
+
+###link
+* url: string
+* text: string
 
 ###media
 * type :string [img / video / audio / ...]
 * source :string
-* setting :**setting**
+* settings :**settings**
 
 ###settings:video
 * showControls :bool
