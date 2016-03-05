@@ -11,7 +11,7 @@ This article contains the specification of the `page data transfer object`.
 
 ###content
 * position :int
-* layer :int
+* level :int
 * title :string
 * text :string
 * media :**media**
