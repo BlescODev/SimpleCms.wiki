@@ -12,8 +12,8 @@ Style, position and size of layer two elements.
 Style, position and size of layer three elements.
 ### title
 Style of each title.
-### content
-Style of the content.
+### text
+Style of the text.
 ### link
 Style of links.
 ### media
