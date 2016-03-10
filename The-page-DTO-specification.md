@@ -19,10 +19,12 @@ This article contains the specification of the `page data transfer object`.
 * children :**content**
 
 ###link
+* position: int
 * url: string
 * text: string
 
 ###media
+* position: int
 * type :string [img / video / audio / ...]
 * source :string
 * settings :**settings**
