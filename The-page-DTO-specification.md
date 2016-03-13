@@ -5,26 +5,23 @@ This article contains the specification of the `page data transfer object`.
 * id :uuid
 * route :route
 * title :string
-* navigation :**contents**
-* content :**contents**
-* footer :**contents**
+* navigation : [int, **contents**]
+* content : [int, **contents**]
+* footer : [int, **contents**]
 
 ###content
-* position :int
 * layer :int
 * title :string
 * text :string
-* media :**media**
-* links :**link**
-* children :**content**
+* media : [int, **media**]
+* links : [int, **link**]
+* children : [int, **content**]
 
 ###link
-* position: int
 * url: string
 * text: string
 
 ###media
-* position: int
 * type :string [img / video / audio / ...]
 * source :string
 * settings :**settings**
