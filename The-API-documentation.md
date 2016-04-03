@@ -5,6 +5,8 @@
 [The pages endpoint specification](https://github.com/BlescODev/SimpleCms/wiki/The-pages-endpoint-specification)
 ## Media
 [The media endpoint specification](https://github.com/BlescODev/SimpleCms/wiki/The-media-endpoint-specification)
+## Settings
+[The settings endpoints specifications](https://github.com/BlescODev/SimpleCms/wiki/The-settings-endpoints-specifications)
 ## CSS
 [The CSS endpoint specification](https://github.com/BlescODev/SimpleCms/wiki/The-CSS-endpoint-specification)
 ## HTML
