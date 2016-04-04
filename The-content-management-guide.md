@@ -1,5 +1,5 @@
 # The content management guide
-One of the core concepts of the SimpleSoftware series is to develop the user interface as simple as possible. We implemented an editor where you can point and click to edit all of your content.
+One of the core concepts of the SimpleSoftware series is to develop a user interface so simple every one can use it. In fact if you need to search for any assistance we think of it as our fault. We are looking to improve the user experience where ever possible and are thankful for any suggestions.
 ##### You need to be logged in to make any changes. Make sure you are logged in before attempting an edit.
 
 ## Switch to edit mode
