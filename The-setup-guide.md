@@ -19,6 +19,9 @@ open a new [console](https://en.wikipedia.org/wiki/Linux_console) window, **navi
 
 If your password is required type it in and hit enter.
 
+The last thing you need to do and from now on the only thing to needed to start the server is execute the Main in the server folder. Navigate to the folder named server  and start the main program like so:
+`python3 Main.py`
+
 Done. You successfully installed and setup SimpleCms. The server should be up and running at
 
 `https://localhost:8080`
@@ -40,6 +43,9 @@ After you have successfully downloaded and unzipped the project from github or v
 Open a new cmd window, **navigate to the SimpleCms** folder and execute
 
 `python setup.py`
+
+The last thing you need to do and from now on the only thing to needed to start the server is execute the Main in the server folder. Navigate to the folder named server  and start the main program like so:
+`python3 Main.py`
 
 Done. You successfully installed and setup SimpleCms. The server should be up and running at
 
