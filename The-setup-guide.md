@@ -4,7 +4,7 @@ Blesc SimpleSoftware is a series of project which aim at developing software whi
 Essentially all you need to do is to download and start it. 
 
 ## Requirements
-You need to have **[python](https://simple.wikipedia.org/wiki/Python_%28programming_language%29)** and **pip** installed on your system for the project to work. If you haven't installed these dependencies, we recommend our [python and pip installation guide](#).
+You need to have **[python](https://simple.wikipedia.org/wiki/Python_%28programming_language%29)** and **pip** installed on your system for the project to work. If you haven't installed these dependencies, we recommend our [python and pip installation guide](https://github.com/BlescODev/SimpleCms/wiki/The-python-and-pip-installation-guide).
 
 If you're working with a Linux machine you need **root privileges** to execute the setup successfully. 
 
